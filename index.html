@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharani Tharan V | Portfolio</title>
+
+  <!-- External CSS (Linked) -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header, footer {
+      text-align: center;
+      padding: 2em;
+      background: #111;
+      color: #fff;
+    }
+    nav a {
+      margin: 0 1em;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 800px;
+      margin: auto;
+      padding: 2em;
+    }
+    h2 {
+      border-left: 4px solid #333;
+      padding-left: 8px;
+    }
+    .project {
+      border: 1px solid #ccc;
+      padding: 1em;
+      margin: 1em 0;
+      border-radius: 6px;
+    }
+    a {
+      color: #007acc;
+      text-decoration: none;
+    }
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1em;
+    }
+    section {
+      display: none;
+    }
+    section.active {
+      display: block;
+    }
+    .code {
+      font-size: 0.85em;
+      color: #555;
+      margin-top: 0.5em;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body style="background-color: #f4f4f4;"><!-- Inline CSS used here -->
+
+  <header>
+    <img src= "profile.jpg"alt="Dharani Tharan V Profile Picture" class="profile-img" />
+    <h1 style="color: #00aced;">DHARANI THARAN V</h1> <!-- Inline CSS applied -->
+    <p>Web Developer & Designer</p>
+    <nav>
+      <a href="#" onclick="showSection('home')">Home</a>
+      <a href="#" onclick="showSection('projects')">Projects</a>
+      <a href="#" onclick="showSection('contact')">Contact</a>
+      <a href="#" onclick="showSection('experience')">Experience</a>
+      <a href="#" onclick="showSection('education')">Education</a>
+      <a href="#" onclick="showSection('interestedJobs')">Interested Jobs</a>
+      <a href="#" onclick="showSection('services')">Services</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="active">
+      <h2>About Me</h2>
+      <p>Hello! I'm a creative and passionate web developer with a keen eye for design and user experience.</p>
+      <p>I earned my Bachelor's degree from KPR Institute of Engineering and Technology (KPRIET).</p>
+      <p>Here are a few things about me:</p>
+      <ul>
+        <li>👨‍💻 Strong foundation in HTML, CSS, JavaScript, and modern frontend frameworks.</li>
+        <li>🎨 Passionate about clean design and intuitive UI/UX experiences.</li>
+        <li>🚀 Eager to learn new technologies and continuously improve.</li>
+        <li>🤝 Enjoy collaborating with teams and bringing ideas to life.</li>
+        <li>🛠 Experienced with version control tools like Git and GitHub.</li>
+      </ul>
+    </section>
+
+    <!-- Other Sections (unchanged) -->
+    <!-- Projects -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="project">
+        <strong>Project 1:</strong>
+        <p>Developed a project about language learning using LLM.</p>
+      </div>
+      <div class="project">
+        <strong>Project 2:</strong>
+        <p>Developed a project as "CAMPUS CART" (product selling website within a college campus).</p>
+        
+      </div>
+            <div class="project">
+        <strong>Project 3:</strong>
+        <p>Developed a project about Stock price prediction using python and machine learning.</p>
+        
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:dhdharani065@gmail.com">dhdharani065@gmail.com</a></p>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="project">
+        <strong>Frontend Developer Intern</strong>
+        <p>Worked at Spagylo Tech pvt.ltd.</p>
+        <div class="code">Code: EXP01</div>
+      </div>
+      <div class="project">
+        <strong>UI/UX Contributor</strong>
+        <p>Contributed to improving the user interface for an open source project.</p>
+        <div class="code">Code: EXP03</div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="project">
+        <strong>Bachelor of Engineering (BE)</strong>
+        <p>KPR Institute of Engineering and Technology (KPRIET)</p>
+        <p>Graduated: 2027</p>
+        <div class="code">Code: EDU01</div>
+      </div>
+      <div class="project">
+      <strong>Diploma in Computer Engineering(DCE))</strong>
+        <p>CIT Sanndwich polytechnic college(CITSPC))</p>
+        <p>Graduated: 2024</p>
+        <div class="code">Code: EDU01</div>
+      </div>
+    </section>
+
+    <!-- Interested Jobs -->
+    <section id="interestedJobs">
+      <h2>Interested Jobs</h2>
+      <ul>
+        <li>Web Developer</li>
+        <li>Front End Developer</li>
+        <li>Application Developer</li>
+      </ul>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <h2>Services</h2>
+      <div class="project">
+        <strong>Front end Developer</strong>
+        <p>Building responsive and interactive user interfaces using HTML, CSS, JavaScript, and modern frameworks.</p>
+        <div class="code">Code: SERV01</div>
+      </div>
+      <div class="project">
+        <strong>Web Page Creator</strong>
+        <p>Designing and developing static or dynamic web pages tailored to your business or personal needs.</p>
+        <div class="code">Code: SERV02</div>
+      </div>
+      <div class="project">
+        <strong>UI/UX Design</strong>
+        <p>Creating intuitive and user-friendly designs to enhance user experience across devices and platforms.</p>
+        <div class="code">Code: SERV03</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Dharani Tharan V. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('main section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
